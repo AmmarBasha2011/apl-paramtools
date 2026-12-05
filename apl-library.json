@@ -1,0 +1,20 @@
+{
+  "name": "paramtools",
+  "package": "paramtools",
+  "version": "1.0.0",
+  "title": "مكتبة paramtools — مكتبة paramtools للغة APL للغة APL",
+  "description": "مكتبة paramtools للغة APL. كلمات عربية للغة APL تلف حزمة paramtools.",
+  "entry": "paramtools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "paramtools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paramtools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paramtools"
+}
